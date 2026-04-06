@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at 20% 0%, #10182c 0%, #080a10 48%, #05070d 100%);
+  color: #d7ddf0;
+}
+
+* {
+  box-sizing: border-box;
+}

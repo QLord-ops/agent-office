@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+backend/.venv/
+backend/aionex.db
+
+# Node / Next
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Environment / secrets — never commit API keys or real .env
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.env
+*.env.local
+.env.local
+frontend/.env.development.local
+frontend/.env.production.local
+frontend/.env.test.local
